@@ -1,0 +1,101 @@
+<html>
+
+    <head>
+        <title>
+            The Dot Bar - Drinks Menu
+        </title>
+         <style>
+
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding:20px;
+            }
+            body{background-color: rgb(195, 188, 188);}
+        </style>
+ </head>
+
+    </h2>
+
+        <div class="row">
+            <div class="image-container"><img src="img/A_Glass01.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass01.png';"
+                onmouseleave="this.src='img/A_Glass01.png';"
+                />
+            </div>
+            
+            <div class="image-container"><img src="img/A_Glass02.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass02.png';"
+                onmouseleave="this.src='img/A_Glass02.png';"
+                 />
+            </div>
+            <div class="image-container"><img src="img/A_Glass03.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass03.png';"
+                onmouseleave="this.src='img/A_Glass03.png';"
+                />
+                </div>
+        <div class="row">
+            <div class="image-container"><img src="img/A_Glass04.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass04.png';"
+                onmouseleave="this.src='img/A_Glass04.png';"
+                 />
+            </div>
+            <div class="image-container"><img src="img/A_Glass05.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass05.png';"
+                onmouseleave="this.src='img/A_Glass05.png';"
+                 />
+            </div>
+            <div class="image-container"><img src="img/A_Glass06.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass06.png';"
+                onmouseleave="this.src='img/A_Glass06.png';"
+                 />
+            </div>
+        </div> 
+         <div class="row">
+            <div class="image-container"><img src="img/A_Glass07.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass07.png';"
+                onmouseleave="this.src='img/A_Glass07.png';"
+                />
+            </div>
+            <div class="image-container"><img src="img/A_Glass08.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass08.png';"
+                onmouseleave="this.src='img/A_Glass08.png';"
+                />
+            </div>
+            <div class="image-container"><img src="img/A_Glass09.png" height="300" width="300"
+                onmouseover="this.src='img/B_Glass09.png';"
+                onmouseleave="this.src='img/A_Glass09.png';"
+                />
+            </div>
+
+    </body>
+
+            <script>
+            var sound1 = new buzz.sound("sound/glitch1.mp3");
+            var sound2 = new buzz.sound("sound/glitch2.mp3");
+            var sound3 = new buzz.sound("sound/glitch3.mp3");
+            var sound4 = new buzz.sound("sound/glitch1.mp3");
+            var sound5 = new buzz.sound("sound/glitch2.mp3");
+            var sound6 = new buzz.sound("sound/glitch3.mp3");
+            var sound7 = new buzz.sound("sound/glitch1.mp3");
+            var sound8 = new buzz.sound("sound/glitch2.mp3");
+            var sound9 = new buzz.sound("sound/glitch3.mp3");
+     
+            window.onload = function() {
+                document.getElementById('img1').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('img2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('img3').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('img4').addEventListener('click', function () {sound4.play(); });
+                document.getElementById('img5').addEventListener('click', function () {sound5.play(); }); 
+                document.getElementById('img6').addEventListener('click', function () {sound6.play(); }); 
+                document.getElementById('img7').addEventListener('click', function () {sound7.play(); }); 
+                document.getElementById('img8').addEventListener('click', function () {sound8.play(); }); 
+                document.getElementById('img9').addEventListener('click', function () {sound9.play(); });
+            }  
+        </script> 
+    
+</html>
